@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.svg" width="100%" alt="Shanmukh-l33t — pentester, security researcher, now exploring AI">
+  <img src="assets/banner.svg" width="100%" alt="Shanmukh-l33t: pentester, security researcher, now exploring AI">
 </p>
 
 ```text
@@ -7,11 +7,20 @@ $ whoami
 Shanmukh Dheekonda
 
 $ cat story.txt
-[ 5+ yrs ]  breaking web, api & network apps — legally
+[ 5+ yrs ]  breaking web, api & network apps, legally
 [ once  ]  hacked NASA. it was legal. ask me.
 [ acks  ]  credited for responsibly disclosing critical vulnerabilities
 [ now   ]  exploring AI & LLM security
+[ oss   ]  patches merged into MCP registry, OpenHands, InvokeAI, litellm
 ```
+
+```text
+$ ./radar --scope upstream --live
+```
+
+<p align="center">
+  <img src="assets/radar.svg" width="100%" alt="Upstream patch radar: my pull requests merged into other projects, rescanned daily">
+</p>
 
 <p align="center">
   <img src="assets/divider.svg" width="100%" alt="">
@@ -35,6 +44,25 @@ $ ls skills/
   <img src="https://img.shields.io/badge/-LINUX-57e255?style=flat-square" alt="linux">
   <img src="https://img.shields.io/badge/-BASH-57e255?style=flat-square" alt="bash">
 </p>
+
+```text
+$ ls projects/
+```
+
+<p align="center">
+  <a href="https://github.com/Shanmukh-l33t/skillporter"><img src="https://img.shields.io/badge/-SKILLPORTER%20%C2%B7%20package%20manager%20for%20agent%20skills-57e255?style=flat-square" alt="skillporter"></a>
+  <a href="https://github.com/Shanmukh-l33t/keyreed"><img src="https://img.shields.io/badge/-KEYREED%20%C2%B7%20local%20voice%20dictation-57e255?style=flat-square" alt="keyreed"></a>
+</p>
+
+<details>
+<summary><code>$ cat .flag</code>  a flag is hidden on this page</summary>
+
+```text
+cat: .flag: permission denied
+hint: the radar has a source too. decode what you find, then send it to me on linkedin.
+```
+
+</details>
 
 ```text
 $ ping shanmukh

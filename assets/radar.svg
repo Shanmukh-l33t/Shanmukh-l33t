@@ -1,0 +1,175 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="600" viewBox="0 0 1200 600" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">
+<!-- you read the source. flag (base64): bDMzdHtyNGQ0cl9zMzNzX3kwdX0= -->
+<rect width="1200" height="600" fill="#050805"/>
+<rect x="0" y="0" width="1" height="600" fill="#0e1a0e"/>
+<rect x="40" y="0" width="1" height="600" fill="#0e1a0e"/>
+<rect x="80" y="0" width="1" height="600" fill="#0e1a0e"/>
+<rect x="120" y="0" width="1" height="600" fill="#0e1a0e"/>
+<rect x="160" y="0" width="1" height="600" fill="#0e1a0e"/>
+<rect x="200" y="0" width="1" height="600" fill="#0e1a0e"/>
+<rect x="240" y="0" width="1" height="600" fill="#0e1a0e"/>
+<rect x="280" y="0" width="1" height="600" fill="#0e1a0e"/>
+<rect x="320" y="0" width="1" height="600" fill="#0e1a0e"/>
+<rect x="360" y="0" width="1" height="600" fill="#0e1a0e"/>
+<rect x="400" y="0" width="1" height="600" fill="#0e1a0e"/>
+<rect x="440" y="0" width="1" height="600" fill="#0e1a0e"/>
+<rect x="480" y="0" width="1" height="600" fill="#0e1a0e"/>
+<rect x="520" y="0" width="1" height="600" fill="#0e1a0e"/>
+<rect x="560" y="0" width="1" height="600" fill="#0e1a0e"/>
+<rect x="600" y="0" width="1" height="600" fill="#0e1a0e"/>
+<rect x="640" y="0" width="1" height="600" fill="#0e1a0e"/>
+<rect x="680" y="0" width="1" height="600" fill="#0e1a0e"/>
+<rect x="720" y="0" width="1" height="600" fill="#0e1a0e"/>
+<rect x="760" y="0" width="1" height="600" fill="#0e1a0e"/>
+<rect x="800" y="0" width="1" height="600" fill="#0e1a0e"/>
+<rect x="840" y="0" width="1" height="600" fill="#0e1a0e"/>
+<rect x="880" y="0" width="1" height="600" fill="#0e1a0e"/>
+<rect x="920" y="0" width="1" height="600" fill="#0e1a0e"/>
+<rect x="960" y="0" width="1" height="600" fill="#0e1a0e"/>
+<rect x="1000" y="0" width="1" height="600" fill="#0e1a0e"/>
+<rect x="1040" y="0" width="1" height="600" fill="#0e1a0e"/>
+<rect x="1080" y="0" width="1" height="600" fill="#0e1a0e"/>
+<rect x="1120" y="0" width="1" height="600" fill="#0e1a0e"/>
+<rect x="1160" y="0" width="1" height="600" fill="#0e1a0e"/>
+<rect x="0" y="0" width="1200" height="1" fill="#0e1a0e"/>
+<rect x="0" y="40" width="1200" height="1" fill="#0e1a0e"/>
+<rect x="0" y="80" width="1200" height="1" fill="#0e1a0e"/>
+<rect x="0" y="120" width="1200" height="1" fill="#0e1a0e"/>
+<rect x="0" y="160" width="1200" height="1" fill="#0e1a0e"/>
+<rect x="0" y="200" width="1200" height="1" fill="#0e1a0e"/>
+<rect x="0" y="240" width="1200" height="1" fill="#0e1a0e"/>
+<rect x="0" y="280" width="1200" height="1" fill="#0e1a0e"/>
+<rect x="0" y="320" width="1200" height="1" fill="#0e1a0e"/>
+<rect x="0" y="360" width="1200" height="1" fill="#0e1a0e"/>
+<rect x="0" y="400" width="1200" height="1" fill="#0e1a0e"/>
+<rect x="0" y="440" width="1200" height="1" fill="#0e1a0e"/>
+<rect x="0" y="480" width="1200" height="1" fill="#0e1a0e"/>
+<rect x="0" y="520" width="1200" height="1" fill="#0e1a0e"/>
+<rect x="0" y="560" width="1200" height="1" fill="#0e1a0e"/>
+<text x="40" y="52" fill="#57e255" font-size="22" font-weight="700" letter-spacing="3">&gt; UPSTREAM PATCH RADAR</text>
+<text x="40" y="78" fill="#2e8b2e" font-size="13" letter-spacing="1">fixes of mine that maintainers merged into their own code · rescanned daily</text>
+<rect x="398" y="34" width="12" height="22" fill="#57e255"><animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.5;0.5;1" dur="1s" repeatCount="indefinite"/></rect>
+<circle cx="300" cy="330" r="58" fill="none" stroke="#2e8b2e" stroke-opacity="0.35" stroke-width="1"/>
+<circle cx="300" cy="330" r="115" fill="none" stroke="#2e8b2e" stroke-opacity="0.45" stroke-width="1"/>
+<circle cx="300" cy="330" r="172" fill="none" stroke="#2e8b2e" stroke-opacity="0.55" stroke-width="1"/>
+<circle cx="300" cy="330" r="230" fill="none" stroke="#2e8b2e" stroke-opacity="0.65" stroke-width="1"/>
+<line x1="70" y1="330" x2="530" y2="330" stroke="#2e8b2e" stroke-opacity="0.35"/>
+<line x1="300" y1="100" x2="300" y2="560" stroke="#2e8b2e" stroke-opacity="0.35"/>
+<line x1="520.0" y1="330.0" x2="530.0" y2="330.0" stroke="#2e8b2e" stroke-opacity="0.6"/>
+<line x1="521.6" y1="369.1" x2="526.5" y2="369.9" stroke="#2e8b2e" stroke-opacity="0.6"/>
+<line x1="511.4" y1="407.0" x2="516.1" y2="408.7" stroke="#2e8b2e" stroke-opacity="0.6"/>
+<line x1="490.5" y1="440.0" x2="499.2" y2="445.0" stroke="#2e8b2e" stroke-opacity="0.6"/>
+<line x1="472.4" y1="474.6" x2="476.2" y2="477.8" stroke="#2e8b2e" stroke-opacity="0.6"/>
+<line x1="444.6" y1="502.4" x2="447.8" y2="506.2" stroke="#2e8b2e" stroke-opacity="0.6"/>
+<line x1="410.0" y1="520.5" x2="415.0" y2="529.2" stroke="#2e8b2e" stroke-opacity="0.6"/>
+<line x1="377.0" y1="541.4" x2="378.7" y2="546.1" stroke="#2e8b2e" stroke-opacity="0.6"/>
+<line x1="339.1" y1="551.6" x2="339.9" y2="556.5" stroke="#2e8b2e" stroke-opacity="0.6"/>
+<line x1="300.0" y1="550.0" x2="300.0" y2="560.0" stroke="#2e8b2e" stroke-opacity="0.6"/>
+<line x1="260.9" y1="551.6" x2="260.1" y2="556.5" stroke="#2e8b2e" stroke-opacity="0.6"/>
+<line x1="223.0" y1="541.4" x2="221.3" y2="546.1" stroke="#2e8b2e" stroke-opacity="0.6"/>
+<line x1="190.0" y1="520.5" x2="185.0" y2="529.2" stroke="#2e8b2e" stroke-opacity="0.6"/>
+<line x1="155.4" y1="502.4" x2="152.2" y2="506.2" stroke="#2e8b2e" stroke-opacity="0.6"/>
+<line x1="127.6" y1="474.6" x2="123.8" y2="477.8" stroke="#2e8b2e" stroke-opacity="0.6"/>
+<line x1="109.5" y1="440.0" x2="100.8" y2="445.0" stroke="#2e8b2e" stroke-opacity="0.6"/>
+<line x1="88.6" y1="407.0" x2="83.9" y2="408.7" stroke="#2e8b2e" stroke-opacity="0.6"/>
+<line x1="78.4" y1="369.1" x2="73.5" y2="369.9" stroke="#2e8b2e" stroke-opacity="0.6"/>
+<line x1="80.0" y1="330.0" x2="70.0" y2="330.0" stroke="#2e8b2e" stroke-opacity="0.6"/>
+<line x1="78.4" y1="290.9" x2="73.5" y2="290.1" stroke="#2e8b2e" stroke-opacity="0.6"/>
+<line x1="88.6" y1="253.0" x2="83.9" y2="251.3" stroke="#2e8b2e" stroke-opacity="0.6"/>
+<line x1="109.5" y1="220.0" x2="100.8" y2="215.0" stroke="#2e8b2e" stroke-opacity="0.6"/>
+<line x1="127.6" y1="185.4" x2="123.8" y2="182.2" stroke="#2e8b2e" stroke-opacity="0.6"/>
+<line x1="155.4" y1="157.6" x2="152.2" y2="153.8" stroke="#2e8b2e" stroke-opacity="0.6"/>
+<line x1="190.0" y1="139.5" x2="185.0" y2="130.8" stroke="#2e8b2e" stroke-opacity="0.6"/>
+<line x1="223.0" y1="118.6" x2="221.3" y2="113.9" stroke="#2e8b2e" stroke-opacity="0.6"/>
+<line x1="260.9" y1="108.4" x2="260.1" y2="103.5" stroke="#2e8b2e" stroke-opacity="0.6"/>
+<line x1="300.0" y1="110.0" x2="300.0" y2="100.0" stroke="#2e8b2e" stroke-opacity="0.6"/>
+<line x1="339.1" y1="108.4" x2="339.9" y2="103.5" stroke="#2e8b2e" stroke-opacity="0.6"/>
+<line x1="377.0" y1="118.6" x2="378.7" y2="113.9" stroke="#2e8b2e" stroke-opacity="0.6"/>
+<line x1="410.0" y1="139.5" x2="415.0" y2="130.8" stroke="#2e8b2e" stroke-opacity="0.6"/>
+<line x1="444.6" y1="157.6" x2="447.8" y2="153.8" stroke="#2e8b2e" stroke-opacity="0.6"/>
+<line x1="472.4" y1="185.4" x2="476.2" y2="182.2" stroke="#2e8b2e" stroke-opacity="0.6"/>
+<line x1="490.5" y1="220.0" x2="499.2" y2="215.0" stroke="#2e8b2e" stroke-opacity="0.6"/>
+<line x1="511.4" y1="253.0" x2="516.1" y2="251.3" stroke="#2e8b2e" stroke-opacity="0.6"/>
+<line x1="521.6" y1="290.9" x2="526.5" y2="290.1" stroke="#2e8b2e" stroke-opacity="0.6"/>
+<g>
+<path d="M300,330 L529.4,314.0 A230,230 0 0 1 530.0,330.0 Z" fill="#57e255" fill-opacity="0.280"/>
+<path d="M300,330 L527.8,298.0 A230,230 0 0 1 529.4,314.0 Z" fill="#57e255" fill-opacity="0.260"/>
+<path d="M300,330 L525.0,282.2 A230,230 0 0 1 527.8,298.0 Z" fill="#57e255" fill-opacity="0.240"/>
+<path d="M300,330 L521.1,266.6 A230,230 0 0 1 525.0,282.2 Z" fill="#57e255" fill-opacity="0.220"/>
+<path d="M300,330 L516.1,251.3 A230,230 0 0 1 521.1,266.6 Z" fill="#57e255" fill-opacity="0.200"/>
+<path d="M300,330 L510.1,236.5 A230,230 0 0 1 516.1,251.3 Z" fill="#57e255" fill-opacity="0.180"/>
+<path d="M300,330 L503.1,222.0 A230,230 0 0 1 510.1,236.5 Z" fill="#57e255" fill-opacity="0.160"/>
+<path d="M300,330 L495.1,208.1 A230,230 0 0 1 503.1,222.0 Z" fill="#57e255" fill-opacity="0.140"/>
+<path d="M300,330 L486.1,194.8 A230,230 0 0 1 495.1,208.1 Z" fill="#57e255" fill-opacity="0.120"/>
+<path d="M300,330 L476.2,182.2 A230,230 0 0 1 486.1,194.8 Z" fill="#57e255" fill-opacity="0.100"/>
+<path d="M300,330 L465.4,170.2 A230,230 0 0 1 476.2,182.2 Z" fill="#57e255" fill-opacity="0.080"/>
+<path d="M300,330 L453.9,159.1 A230,230 0 0 1 465.4,170.2 Z" fill="#57e255" fill-opacity="0.060"/>
+<path d="M300,330 L441.6,148.8 A230,230 0 0 1 453.9,159.1 Z" fill="#57e255" fill-opacity="0.040"/>
+<path d="M300,330 L428.6,139.3 A230,230 0 0 1 441.6,148.8 Z" fill="#57e255" fill-opacity="0.020"/>
+<line x1="300" y1="330" x2="530" y2="330" stroke="#57e255" stroke-width="2"/>
+<animateTransform attributeName="transform" type="rotate" from="0 300 330" to="360 300 330" dur="6.0s" repeatCount="indefinite"/></g>
+<circle cx="300" cy="330" r="4" fill="#57e255"/>
+<circle cx="360.5" cy="352.0" r="5" fill="#57e255" opacity="0.2"><animate attributeName="opacity" values="1;0.2;0.2" keyTimes="0;0.6;1" dur="6.0s" begin="0.33s" repeatCount="indefinite"/></circle>
+<circle cx="360.5" cy="352.0" r="5" fill="none" stroke="#57e255" opacity="0"><animate attributeName="r" values="5;22;22" keyTimes="0;0.35;1" dur="6.0s" begin="0.33s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.9;0;0" keyTimes="0;0.35;1" dur="6.0s" begin="0.33s" repeatCount="indefinite"/></circle>
+<text x="369.5" y="345.0" fill="#2e8b2e" font-size="11">01</text>
+<circle cx="211.6" cy="366.6" r="5" fill="#57e255" opacity="0.2"><animate attributeName="opacity" values="1;0.2;0.2" keyTimes="0;0.6;1" dur="6.0s" begin="2.63s" repeatCount="indefinite"/></circle>
+<circle cx="211.6" cy="366.6" r="5" fill="none" stroke="#57e255" opacity="0"><animate attributeName="r" values="5;22;22" keyTimes="0;0.35;1" dur="6.0s" begin="2.63s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.9;0;0" keyTimes="0;0.35;1" dur="6.0s" begin="2.63s" repeatCount="indefinite"/></circle>
+<text x="220.6" y="359.6" fill="#2e8b2e" font-size="11">02</text>
+<circle cx="346.5" cy="230.3" r="5" fill="#57e255" opacity="0.2"><animate attributeName="opacity" values="1;0.2;0.2" keyTimes="0;0.6;1" dur="6.0s" begin="4.92s" repeatCount="indefinite"/></circle>
+<circle cx="346.5" cy="230.3" r="5" fill="none" stroke="#57e255" opacity="0"><animate attributeName="r" values="5;22;22" keyTimes="0;0.35;1" dur="6.0s" begin="4.92s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.9;0;0" keyTimes="0;0.35;1" dur="6.0s" begin="4.92s" repeatCount="indefinite"/></circle>
+<text x="355.5" y="223.3" fill="#2e8b2e" font-size="11">03</text>
+<circle cx="339.6" cy="455.9" r="5" fill="#57e255" opacity="0.2"><animate attributeName="opacity" values="1;0.2;0.2" keyTimes="0;0.6;1" dur="6.0s" begin="1.21s" repeatCount="indefinite"/></circle>
+<circle cx="339.6" cy="455.9" r="5" fill="none" stroke="#57e255" opacity="0"><animate attributeName="r" values="5;22;22" keyTimes="0;0.35;1" dur="6.0s" begin="1.21s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.9;0;0" keyTimes="0;0.35;1" dur="6.0s" begin="1.21s" repeatCount="indefinite"/></circle>
+<text x="348.6" y="448.9" fill="#2e8b2e" font-size="11">04</text>
+<circle cx="153.8" cy="245.5" r="5" fill="#57e255" opacity="0.2"><animate attributeName="opacity" values="1;0.2;0.2" keyTimes="0;0.6;1" dur="6.0s" begin="3.50s" repeatCount="indefinite"/></circle>
+<circle cx="153.8" cy="245.5" r="5" fill="none" stroke="#57e255" opacity="0"><animate attributeName="r" values="5;22;22" keyTimes="0;0.35;1" dur="6.0s" begin="3.50s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.9;0;0" keyTimes="0;0.35;1" dur="6.0s" begin="3.50s" repeatCount="indefinite"/></circle>
+<text x="162.8" y="238.5" fill="#2e8b2e" font-size="11">05</text>
+<circle cx="470.4" cy="292.3" r="5" fill="#57e255" opacity="0.2"><animate attributeName="opacity" values="1;0.2;0.2" keyTimes="0;0.6;1" dur="6.0s" begin="5.79s" repeatCount="indefinite"/></circle>
+<circle cx="470.4" cy="292.3" r="5" fill="none" stroke="#57e255" opacity="0"><animate attributeName="r" values="5;22;22" keyTimes="0;0.35;1" dur="6.0s" begin="5.79s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.9;0;0" keyTimes="0;0.35;1" dur="6.0s" begin="5.79s" repeatCount="indefinite"/></circle>
+<text x="479.4" y="285.3" fill="#2e8b2e" font-size="11">06</text>
+<circle cx="190.8" cy="485.6" r="5" fill="#57e255" opacity="0.2"><animate attributeName="opacity" values="1;0.2;0.2" keyTimes="0;0.6;1" dur="6.0s" begin="2.08s" repeatCount="indefinite"/></circle>
+<circle cx="190.8" cy="485.6" r="5" fill="none" stroke="#57e255" opacity="0"><animate attributeName="r" values="5;22;22" keyTimes="0;0.35;1" dur="6.0s" begin="2.08s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.9;0;0" keyTimes="0;0.35;1" dur="6.0s" begin="2.08s" repeatCount="indefinite"/></circle>
+<text x="199.8" y="478.6" fill="#2e8b2e" font-size="11">07</text>
+<circle cx="275.2" cy="140.1" r="5" fill="#57e255" opacity="0.2"><animate attributeName="opacity" values="1;0.2;0.2" keyTimes="0;0.6;1" dur="6.0s" begin="4.38s" repeatCount="indefinite"/></circle>
+<circle cx="275.2" cy="140.1" r="5" fill="none" stroke="#57e255" opacity="0"><animate attributeName="r" values="5;22;22" keyTimes="0;0.35;1" dur="6.0s" begin="4.38s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.9;0;0" keyTimes="0;0.35;1" dur="6.0s" begin="4.38s" repeatCount="indefinite"/></circle>
+<text x="284.2" y="133.1" fill="#2e8b2e" font-size="11">08</text>
+<circle cx="451.5" cy="457.4" r="5" fill="#57e255" opacity="0.2"><animate attributeName="opacity" values="1;0.2;0.2" keyTimes="0;0.6;1" dur="6.0s" begin="0.67s" repeatCount="indefinite"/></circle>
+<circle cx="451.5" cy="457.4" r="5" fill="none" stroke="#57e255" opacity="0"><animate attributeName="r" values="5;22;22" keyTimes="0;0.35;1" dur="6.0s" begin="0.67s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.9;0;0" keyTimes="0;0.35;1" dur="6.0s" begin="0.67s" repeatCount="indefinite"/></circle>
+<text x="460.5" y="450.4" fill="#2e8b2e" font-size="11">09</text>
+<circle cx="93.2" cy="338.8" r="5" fill="#57e255" opacity="0.2"><animate attributeName="opacity" values="1;0.2;0.2" keyTimes="0;0.6;1" dur="6.0s" begin="2.96s" repeatCount="indefinite"/></circle>
+<circle cx="93.2" cy="338.8" r="5" fill="none" stroke="#57e255" opacity="0"><animate attributeName="r" values="5;22;22" keyTimes="0;0.35;1" dur="6.0s" begin="2.96s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.9;0;0" keyTimes="0;0.35;1" dur="6.0s" begin="2.96s" repeatCount="indefinite"/></circle>
+<text x="102.2" y="331.8" fill="#2e8b2e" font-size="11">10</text>
+<text x="590" y="128" fill="#2e8b2e" font-size="13" letter-spacing="1">CONTACTS · MERGED UPSTREAM</text>
+<g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="0.40s" dur="0.3s" fill="freeze"/>
+<text x="590" y="160" font-size="14"><tspan fill="#2e8b2e">01 </tspan><tspan fill="#57e255" font-weight="700">[PATCHED]</tspan><tspan fill="#57e255"> OpenHands/OpenHands #19950</tspan></text>
+<text x="626" y="175" fill="#2e8b2e" font-size="11">fix: forward the client origin to the editor …  ·  +195 −2 · by @VascoSch92</text></g>
+<g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="0.62s" dur="0.3s" fill="freeze"/>
+<text x="590" y="194" font-size="14"><tspan fill="#2e8b2e">02 </tspan><tspan fill="#57e255" font-weight="700">[PATCHED]</tspan><tspan fill="#57e255"> invoke-ai/InvokeAI #10375</tspan></text>
+<text x="626" y="209" fill="#2e8b2e" font-size="11">fix(model-manager): classify MiniMax H3 hybri…  ·  +82 −3 · by @Pfannkuchensack</text></g>
+<g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="0.84s" dur="0.3s" fill="freeze"/>
+<text x="590" y="228" font-size="14"><tspan fill="#2e8b2e">03 </tspan><tspan fill="#57e255" font-weight="700">[PATCHED]</tspan><tspan fill="#57e255"> invoke-ai/InvokeAI #10239</tspan></text>
+<text x="626" y="243" fill="#2e8b2e" font-size="11">fix(lora): identify SimpleTuner LyCORIS flat-…  ·  +1770 −9 · by @Pfannkuchensack</text></g>
+<g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="1.06s" dur="0.3s" fill="freeze"/>
+<text x="590" y="262" font-size="14"><tspan fill="#2e8b2e">04 </tspan><tspan fill="#57e255" font-weight="700">[PATCHED]</tspan><tspan fill="#57e255"> BerriAI/litellm #52840</tspan></text>
+<text x="626" y="277" fill="#2e8b2e" font-size="11">fix(proxy): honor the Cache-Control no-cache …  ·  +92 −13 · by @mateo-berri</text></g>
+<g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="1.28s" dur="0.3s" fill="freeze"/>
+<text x="590" y="296" font-size="14"><tspan fill="#2e8b2e">05 </tspan><tspan fill="#57e255" font-weight="700">[PATCHED]</tspan><tspan fill="#57e255"> jupyterlab/jupyterlab #20451</tspan></text>
+<text x="626" y="311" fill="#2e8b2e" font-size="11">Disable git hooks when the snapshot bots comm…  ·  +6 −0 · by @krassowski</text></g>
+<g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="1.50s" dur="0.3s" fill="freeze"/>
+<text x="590" y="330" font-size="14"><tspan fill="#2e8b2e">06 </tspan><tspan fill="#57e255" font-weight="700">[PATCHED]</tspan><tspan fill="#57e255"> PrefectHQ/prefect #23912</tspan></text>
+<text x="626" y="345" fill="#2e8b2e" font-size="11">fix(ui-v2): make the subflow run count respec…  ·  +71 −1 · by @desertaxle</text></g>
+<g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="1.72s" dur="0.3s" fill="freeze"/>
+<text x="590" y="364" font-size="14"><tspan fill="#2e8b2e">07 </tspan><tspan fill="#57e255" font-weight="700">[PATCHED]</tspan><tspan fill="#57e255"> modelcontextprotocol/registry #1847</tspan></text>
+<text x="626" y="379" fill="#2e8b2e" font-size="11">fix(auth/http): retry transient fetch failure…  ·  +514 −14 · by @rdimitrov</text></g>
+<g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="1.94s" dur="0.3s" fill="freeze"/>
+<text x="590" y="398" font-size="14"><tspan fill="#2e8b2e">08 </tspan><tspan fill="#57e255" font-weight="700">[PATCHED]</tspan><tspan fill="#57e255"> modelcontextprotocol/registry #1849</tspan></text>
+<text x="626" y="413" fill="#2e8b2e" font-size="11">fix(auth): verify against every published pro…  ·  +308 −8 · by @rdimitrov</text></g>
+<g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="2.16s" dur="0.3s" fill="freeze"/>
+<text x="590" y="432" font-size="14"><tspan fill="#2e8b2e">09 </tspan><tspan fill="#57e255" font-weight="700">[PATCHED]</tspan><tspan fill="#57e255"> epi052/feroxbuster #1337</tspan></text>
+<text x="626" y="447" fill="#2e8b2e" font-size="11">fix: hand each parallel child its output path…  ·  +233 −22 · by @epi052</text></g>
+<g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="2.38s" dur="0.3s" fill="freeze"/>
+<text x="590" y="466" font-size="14"><tspan fill="#2e8b2e">10 </tspan><tspan fill="#57e255" font-weight="700">[PATCHED]</tspan><tspan fill="#57e255"> wapiti-scanner/wapiti #824</tspan></text>
+<text x="626" y="481" fill="#2e8b2e" font-size="11">docs: fix &#x27;bellow&#x27; -&gt; &#x27;below&#x27; typo in man pag…  ·  +9 −9 · by @devl00p</text></g>
+<text x="40" y="578" fill="#57e255" font-size="14" letter-spacing="2">10 MERGED UPSTREAM   ·   72 IN REVIEW   ·   53 REPOS TOUCHED</text>
+<text x="1160" y="578" fill="#2e8b2e" font-size="12" text-anchor="end">newest contact 2026-11-30</text>
+</svg>
